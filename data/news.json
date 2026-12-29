@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T21:36:19.004473+09:00",
-  "generated_at_display": "2026.12.28 21:36 KST",
+  "generated_at": "2026-12-29T09:19:50.027832+09:00",
+  "generated_at_display": "2026.12.29 09:19 KST",
   "sources": {
     "ubi": {
       "name": "유비리서치넷",
@@ -124,6 +124,13 @@
       "url": "https://news.samsungdisplay.com/",
       "items": [
         {
+          "title": "삼성D, '에브리사이트'와 협력해 올레도스 탑재한 AR 솔루션 개발",
+          "url": "https://news.samsungdisplay.com/34562",
+          "date": "",
+          "tag": "",
+          "desc": "삼성디스플레이가 AR 광학기술 전문기업 에브리사이트와 협력해 RGB 올레도스(OLEDoS: OLED on Silicon)와 광학 기술을 결합한 AR 글라스용 차세대 디스플레이 솔루션 개발에 돌입한다. 삼성디스플레이는 에브리사이트와 공동 개발 및 마케팅을 위한 양해각서(MOU)를 29일 체결했다고 밝혔다. 이번 협약은 삼성디스플레이가 AR 글라스 기업과 맺은 최초의 MOU다."
+        },
+        {
           "title": "삼성디스플레이, CES서 최대 1100Hz 고주사율 QD-OLED 공개",
           "url": "https://news.samsungdisplay.com/34561",
           "date": "",
@@ -136,13 +143,6 @@
           "date": "",
           "tag": "",
           "desc": "삼성디스플레이가 패널 구조 혁신을 통해 TV용 OLED 제품 중 가장 밝은 '최대 5,200니트(nit)' QD-OLED를 선보인다. 삼성디스플레이는 오는 1월 미국 라스베이거스에서 열리는 세계 최대 정보기술(IT)·가전 전시회 'CES 2027'에서 최대 밝기 5,200니트 QD-OLED 신제품을 공개한다. 이번 제품은 2026년형 대비 최대 밝기가 4,500니트에서 5,200니트로 약 16% 향상됐다."
-        },
-        {
-          "title": "[디스플레이 용어.zip] EP.52 : UTG™(Ultra Thin Glass)",
-          "url": "https://news.samsungdisplay.com/34559",
-          "date": "",
-          "tag": "",
-          "desc": "UTG™(Ultra Thin Glass)는 디스플레이를 보호하는 커버윈도우에 사용되는 초박형 강화유리입니다. 유리 특유의 높은 투명도와 긁힘에 강한 특성을 갖춰 선명한 화질을 유지하면서도, 유연하게 접을 수 있어 폴더블 디스플레이에 주로 활용되고 있습니다."
         }
       ]
     },
